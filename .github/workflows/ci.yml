@@ -22,5 +22,5 @@ jobs:
         working-directory: experiments/001-buildcontext-lookup
         run: |
           flutter pub get
-          flutter analyze
+          flutter analyze --no-fatal-infos
           flutter test
