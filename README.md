@@ -18,5 +18,5 @@ flutter test
 | # | Series | Topic | Experiment | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | `001` | Flutter Under the Hood | Why `BuildContext` Is Not Just a Widget Parameter | [`experiments/001-buildcontext-lookup`](experiments/001-buildcontext-lookup) | Live |
-| `002` | Dart Demystified | Microtask Queue vs Event Queue | `experiments/002-dart-event-loop` | Planned |
+| `002` | Dart Demystified | Microtask Queue vs Event Queue | [`experiments/002-dart-event-loop`](experiments/002-dart-event-loop) | Live |
 | `003` | Mobile Engineering Explained | App Lifecycle & Background States | `experiments/003-app-lifecycle` | Planned |

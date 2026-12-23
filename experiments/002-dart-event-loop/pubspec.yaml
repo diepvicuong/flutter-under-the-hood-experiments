@@ -1,0 +1,10 @@
+name: dart_event_loop_experiment
+description: Minimal reproducible experiment showing Dart Call Stack, Microtask Queue, and Event Queue execution order.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dev_dependencies:
+  test: ^1.25.0

@@ -24,3 +24,10 @@ jobs:
           flutter pub get
           flutter analyze --no-fatal-infos
           flutter test
+
+      - name: Verify 002-dart-event-loop
+        working-directory: experiments/002-dart-event-loop
+        run: |
+          dart pub get
+          dart analyze
+          dart test
