@@ -31,3 +31,24 @@ jobs:
           dart pub get
           dart analyze
           dart test
+
+      - name: Verify 003-widget-key-reordering
+        working-directory: experiments/003-widget-key-reordering
+        run: |
+          flutter pub get
+          flutter analyze --no-fatal-infos
+          flutter test
+
+      - name: Verify 004-dart-async-vs-isolate
+        working-directory: experiments/004-dart-async-vs-isolate
+        run: |
+          dart pub get
+          dart analyze
+          dart test
+
+      - name: Verify 005-retry-backoff-jitter
+        working-directory: experiments/005-retry-backoff-jitter
+        run: |
+          dart pub get
+          dart analyze
+          dart test

@@ -19,4 +19,6 @@ flutter test
 | :--- | :--- | :--- | :--- | :--- |
 | `001` | Flutter Under the Hood | Why `BuildContext` Is Not Just a Widget Parameter | [`experiments/001-buildcontext-lookup`](experiments/001-buildcontext-lookup) | Live |
 | `002` | Dart Demystified | Microtask Queue vs Event Queue | [`experiments/002-dart-event-loop`](experiments/002-dart-event-loop) | Live |
-| `003` | Mobile Engineering Explained | App Lifecycle & Background States | `experiments/003-app-lifecycle` | Planned |
+| `003` | Flutter Under the Hood | Why StatefulWidget Loses State When Reordered | [`experiments/003-widget-key-reordering`](experiments/003-widget-key-reordering) | Live |
+| `004` | Dart Demystified | Why `async` Does Not Run on Another Thread | [`experiments/004-dart-async-vs-isolate`](experiments/004-dart-async-vs-isolate) | Live |
+| `005` | Mobile Engineering Explained | Why Naive HTTP Retries Break Your Backend | [`experiments/005-retry-backoff-jitter`](experiments/005-retry-backoff-jitter) | Live |
