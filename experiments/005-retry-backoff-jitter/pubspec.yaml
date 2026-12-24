@@ -1,0 +1,10 @@
+name: retry_backoff_jitter_experiment
+description: Minimal reproducible experiment comparing fixed retry vs capped exponential backoff with full jitter.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dev_dependencies:
+  test: ^1.25.0
